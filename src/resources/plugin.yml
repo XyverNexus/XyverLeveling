@@ -1,0 +1,20 @@
+name: XyverUtils
+version: '0.0.1'
+main: Main
+api-version: '1.21'
+commands:
+  yell:
+    description: Shows a screen announcement
+    usage: /yell <player|self|all> <message>
+    permission: XyverUtils.yell
+
+permissions:
+  XyverUtils.yell:
+    description: Allows using /yell
+    default: true
+  XyverUtils.yell.all:
+    description: Allows sending screen titles to all players
+    default: op
+
+    permission-message: "§x§5§4§D§A§F§4X§x§5§4§C§C§E§Dy§x§5§4§B§E§E§6v§x§5§4§B§1§D§Fe§x§5§4§A§3§D§8r§x§5§4§9§5§D§2U§x§5§4§8§7§C§Bt§x§5§4§7§A§C§4i§x§5§4§6§C§B§Dl§x§5§4§5§E§B§6s §r| You do not have permission to run this!"
+    
